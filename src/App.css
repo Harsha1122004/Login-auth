@@ -1,0 +1,75 @@
+/* Full page background */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card container */
+.auth-container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 350px;
+  text-align: center;
+}
+
+/* Headings */
+.auth-container h2 {
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 26px;
+}
+
+.auth-container p {
+  margin-bottom: 25px;
+  color: #777;
+  font-size: 14px;
+}
+
+/* Inputs */
+.auth-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: border 0.3s;
+}
+
+.auth-container input:focus {
+  border-color: #2575fc;
+}
+
+/* Button */
+.auth-container button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2575fc;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.auth-container button:hover {
+  background: #1a5ed8;
+}
+
+/* Bottom link */
+.auth-container p span {
+  color: #2575fc;
+  font-weight: 600;
+  cursor: pointer;
+}
